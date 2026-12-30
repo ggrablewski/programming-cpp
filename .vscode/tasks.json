@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build SFML App",
+            "type": "shell",
+            "command": "C:\\ProgramData\\mingw64\\bin\\g++.exe",
+            "args": [
+                "-Wall",
+                "-IC:\\ProgramData\\mingw64\\SFML-2.6.2\\include",
+                "${workspaceFolder}\\${fileBasenameNoExtension}.cpp",
+                "-LC:\\ProgramData\\mingw64\\SFML-2.6.2\\lib",
+                "-lsfml-graphics",
+                "-lsfml-window",
+                "-lsfml-system",
+                "-o",
+                "${workspaceFolder}\\output\\${fileBasenameNoExtension}.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}

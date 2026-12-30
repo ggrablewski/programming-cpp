@@ -1,0 +1,13 @@
+{
+    "c-cpp-compile-run.c-compiler": "C:\\ProgramData\\mingw64\\bin\\gcc.exe",
+    "c-cpp-compile-run.cpp-compiler": "C:\\ProgramData\\mingw64\\bin\\g++.exe",
+    "C_Cpp.default.compilerPath": "c:\\ProgramData\\TDM-GCC-64\\bin\\g++.exe",
+    "files.associations": {
+        "fstream": "cpp"
+    },
+    "c-cpp-compile-run.c-linker-flags": "-LC:\\ProgramData\\mingw64\\SFML-2.6.2\\lib -lsfml-graphics -lsfml-window -lsfml-system",
+    "c-cpp-compile-run.c-flags": "-Wall -Wextra -g3 -IC:\\ProgramData\\mingw64\\SFML-2.6.2\\include",
+    "c-cpp-compile-run.cpp-flags": "-Wall -Wextra -g3 -IC:\\ProgramData\\mingw64\\SFML-2.6.2\\include",
+    "c-cpp-compile-run.cpp-linker-flags": "-LC:\\ProgramData\\mingw64\\SFML-2.6.2\\lib -lsfml-graphics -lsfml-window -lsfml-system",
+    "c-cpp-compile-run.run-args": "2.5 3.4"
+}
